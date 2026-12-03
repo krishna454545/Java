@@ -18,3 +18,8 @@ Please read our [Contribution Guidelines](CONTRIBUTING.md) before you contribute
 
 ## Algorithms
 Our [directory](DIRECTORY.md) contains the full list of algorithms implemented in Java.
+## My GitHub Practice
+
+I learned how to fork a repository.
+
+I am practicing Git and GitHub.
